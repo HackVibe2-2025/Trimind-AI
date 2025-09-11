@@ -30,8 +30,8 @@ A comprehensive computer vision system for real-time Personal Protective Equipme
 
 1. **Clone the repository**
 ```bash
-git clone <repository-url>
-cd smart-ppe-compliance-checker
+git clone https://github.com/HackVibe2-2025/Trimind-AI.git
+cd Trimind-AI
 ```
 
 2. **Install dependencies**
@@ -40,9 +40,9 @@ pip install -r requirements.txt
 ```
 
 3. **Download the trained model**
-The system uses a pre-trained YOLOv9 model for PPE detection. The model file should be placed in:
+The system uses a pre-trained YOLOv9 model for PPE detection. Download the model file and place it in:
 ```
-archive (1)/runs/detect/yolov9e_ppe_css_50_epochs/weights/best.pt
+models/best.pt
 ```
 
 ## 🎯 Quick Start
@@ -82,10 +82,10 @@ smart-ppe-compliance-checker/
 ├── gamification_system.py    # Points, badges, leaderboards
 ├── dashboard.py              # Streamlit web dashboard
 ├── realtime_processor.py     # Real-time video processing
+├── worker_reports.py         # Enhanced worker reporting
 ├── config.py                 # Configuration settings
 ├── requirements.txt          # Python dependencies
 ├── README.md                 # This file
-├── archive (1)/              # Trained model and data
 ├── logs/                     # CSV logs and analytics
 └── output/                   # Generated images and reports
 ```
