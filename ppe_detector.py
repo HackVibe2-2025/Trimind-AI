@@ -174,7 +174,7 @@ class PPEDetector:
         
         return annotated_frame
     
-    def log_detection(self, detections, compliance_result, frame_path=None):
+    def log_detection(self, detections, compliance_result, frame_path=None, worker_id=None, worker_role=None):
         """
         Log detection results to CSV
         """
@@ -186,7 +186,9 @@ class PPEDetector:
             'violations': ', '.join(compliance_result['violations']),
             'detected_items': ', '.join(compliance_result['detected_items']),
             'num_detections': len(detections),
-            'frame_path': frame_path or 'realtime'
+            'frame_path': frame_path or 'realtime',
+            'worker_id': worker_id if worker_id is not None else '',
+            'worker_role': worker_role if worker_role is not None else ''
         }
         
         # Add to history

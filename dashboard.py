@@ -281,6 +281,9 @@ def main():
         with col2:
             worker_role = st.selectbox("Worker Role", list(COMPLIANCE_RULES.keys()), index=0)
         
+        # Worker ID input
+        worker_id_input = st.text_input("Worker ID (optional)", key="worker_id_input", help="Tag detections with a worker identifier for per-worker reports")
+        
         # Start/Stop camera button
         if 'camera_running' not in st.session_state:
             st.session_state.camera_running = False
@@ -296,9 +299,7 @@ def main():
             # Create placeholder for live feed
             live_placeholder = st.empty()
             
-            # Import camera and detection modules
-            import cv2
-            from ppe_detector import PPEDetector
+            # Use top-level imports (avoid inner import that shadows module scope)
             
             # Initialize detector
             detector = PPEDetector()
@@ -368,7 +369,12 @@ def main():
                         
                         # Log detection
                         if frame_count % 30 == 0:  # Log every 30 frames
-                            detector.log_detection(detections, compliance_result)
+                            detector.log_detection(
+                                detections,
+                                compliance_result,
+                                worker_id=(worker_id_input.strip() if worker_id_input else None),
+                                worker_role=worker_role
+                            )
                         
                         # Small delay to prevent overwhelming the UI
                         time.sleep(0.1)
