@@ -1,0 +1,51 @@
+{
+  "timestamp": "2025-09-10T22:04:23.807174",
+  "frame_shape": [
+    640,
+    640,
+    3
+  ],
+  "num_detections": 16,
+  "detection_classes": [
+    "Hardhat",
+    "machinery",
+    "Person",
+    "NO-Safety Vest",
+    "machinery",
+    "Safety Vest",
+    "Person",
+    "Person",
+    "Safety Vest",
+    "NO-Mask",
+    "Person",
+    "Person",
+    "Person",
+    "Person",
+    "Safety Vest",
+    "Safety Vest"
+  ],
+  "detection_confidences": [
+    0.9610916972160339,
+    0.9610322117805481,
+    0.947944164276123,
+    0.9471925497055054,
+    0.9226517677307129,
+    0.9158641695976257,
+    0.9070925712585449,
+    0.8877115845680237,
+    0.8862859606742859,
+    0.8799889087677002,
+    0.87544184923172,
+    0.8126766681671143,
+    0.6578808426856995,
+    0.5892937183380127,
+    0.5683042407035828,
+    0.5515836477279663
+  ],
+  "compliance_score": 0,
+  "is_compliant": false,
+  "violations": [
+    "NO-Safety Vest"
+  ],
+  "missing_items": []
+}
