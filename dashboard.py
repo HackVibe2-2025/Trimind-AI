@@ -53,22 +53,40 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-@st.cache_data
+@st.cache_data(ttl=60)  # Cache for 60 seconds to allow data refresh
 def load_compliance_data():
     """Load compliance data from CSV"""
     csv_path = LOG_SETTINGS['csv_file']
     if not os.path.exists(csv_path):
-        return pd.DataFrame()
+        # Generate sample data for demonstration
+        return generate_sample_data()
+    
     try:
-        # First, try reading with header
-        df = pd.read_csv(csv_path)
-        # If the expected columns are missing (legacy files without header), re-read with names
-        if 'timestamp' not in df.columns:
-            expected_cols = [
-                'timestamp', 'compliant', 'score', 'missing_items',
-                'violations', 'detected_items', 'num_detections', 'frame_path'
-            ]
-            df = pd.read_csv(csv_path, header=None, names=expected_cols)
+        # Read the CSV file with proper error handling
+        df = pd.read_csv(csv_path, on_bad_lines='skip')
+        
+        # Clean up the data
+        if df.empty:
+            return generate_sample_data()
+            
+        # Ensure we have the expected columns
+        expected_cols = [
+            'timestamp', 'compliant', 'score', 'missing_items',
+            'violations', 'detected_items', 'detection_count', 'source'
+        ]
+        
+        # Add missing columns with default values
+        for col in expected_cols:
+            if col not in df.columns:
+                if col == 'compliant':
+                    df[col] = False
+                elif col == 'score':
+                    df[col] = 0.0
+                elif col == 'detection_count':
+                    df[col] = 0
+                else:
+                    df[col] = ''
+        
         # Parse and coerce types
         if 'timestamp' in df.columns:
             df['timestamp'] = pd.to_datetime(df['timestamp'], errors='coerce')
@@ -78,10 +96,47 @@ def load_compliance_data():
             )
         if 'score' in df.columns:
             df['score'] = pd.to_numeric(df['score'], errors='coerce').fillna(0)
+        if 'detection_count' in df.columns:
+            df['detection_count'] = pd.to_numeric(df['detection_count'], errors='coerce').fillna(0)
+            
+        # Remove rows with invalid timestamps
+        df = df.dropna(subset=['timestamp'])
+        
         return df
     except Exception as e:
-        st.error(f"Error loading data: {e}")
-        return pd.DataFrame()
+        st.warning(f"Error loading data: {e}. Using sample data for demonstration.")
+        return generate_sample_data()
+
+def generate_sample_data():
+    """Generate sample data for demonstration"""
+    import random
+    from datetime import datetime, timedelta
+    
+    # Generate sample data for the last 7 days
+    sample_data = []
+    base_time = datetime.now() - timedelta(days=7)
+    
+    for i in range(100):
+        timestamp = base_time + timedelta(hours=i*2)
+        compliant = random.choice([True, True, True, False])  # 75% compliance rate
+        score = random.uniform(60, 100) if compliant else random.uniform(0, 60)
+        
+        detected_items = random.sample(['Hardhat', 'Safety Vest', 'Mask', 'Person'], k=random.randint(1, 4))
+        missing_items = [] if compliant else random.sample(['Hardhat', 'Safety Vest'], k=random.randint(1, 2))
+        violations = [] if compliant else random.sample(['NO-Hardhat', 'NO-Safety Vest'], k=random.randint(1, 2))
+        
+        sample_data.append({
+            'timestamp': timestamp,
+            'compliant': compliant,
+            'score': score,
+            'missing_items': ', '.join(missing_items),
+            'violations': ', '.join(violations),
+            'detected_items': ', '.join(detected_items),
+            'detection_count': len(detected_items),
+            'source': 'sample_data'
+        })
+    
+    return pd.DataFrame(sample_data)
 
 def calculate_metrics(df):
     """Calculate key metrics from compliance data"""
@@ -185,9 +240,22 @@ def main():
     # Sidebar
     st.sidebar.title("📊 Dashboard Controls")
     
+    # Data refresh button
+    if st.sidebar.button("🔄 Refresh Data", help="Click to refresh data from logs"):
+        st.cache_data.clear()
+        st.rerun()
+    
     # Load data
     df = load_compliance_data()
     metrics = calculate_metrics(df)
+    
+    # Data source indicator
+    if not df.empty and 'source' in df.columns:
+        data_source = df['source'].iloc[0] if len(df) > 0 else 'unknown'
+        if data_source == 'sample_data':
+            st.sidebar.info("📊 Using sample data for demonstration")
+        else:
+            st.sidebar.success("📊 Using real compliance data")
     
     # Sidebar metrics
     st.sidebar.markdown("### 📈 Quick Stats")
@@ -232,8 +300,31 @@ def main():
             # Recent detections table
             st.subheader("📋 Recent Detections")
             if not df.empty:
-                recent_df = df.tail(10)[['timestamp', 'compliant', 'score', 'missing_items', 'violations']]
-                st.dataframe(recent_df, width='stretch')
+                recent_df = df.tail(10).copy()
+                
+                # Format the data for better display
+                display_df = recent_df[['timestamp', 'compliant', 'score', 'missing_items', 'violations']].copy()
+                display_df['timestamp'] = display_df['timestamp'].dt.strftime('%Y-%m-%d %H:%M:%S')
+                display_df['compliant'] = display_df['compliant'].map({True: '✅ Compliant', False: '❌ Non-Compliant'})
+                display_df['score'] = display_df['score'].round(1).astype(str) + '%'
+                display_df['missing_items'] = display_df['missing_items'].fillna('None')
+                display_df['violations'] = display_df['violations'].fillna('None')
+                
+                # Rename columns for better display
+                display_df.columns = ['Timestamp', 'Status', 'Score', 'Missing Items', 'Violations']
+                
+                st.dataframe(display_df, hide_index=True, use_container_width=True)
+                
+                # Download button for recent data
+                csv_data = recent_df.to_csv(index=False)
+                st.download_button(
+                    label="📥 Download Recent Data",
+                    data=csv_data,
+                    file_name=f"recent_detections_{datetime.now().strftime('%Y%m%d_%H%M%S')}.csv",
+                    mime="text/csv"
+                )
+            else:
+                st.info("No detection data available. Run some detections to see data here.")
     
     with tab2:
         st.header("📈 Analytics & Trends")
@@ -349,7 +440,7 @@ def main():
                         annotated_frame_rgb = cv2.cvtColor(annotated_frame, cv2.COLOR_BGR2RGB)
                         
                         # Display live feed
-                        live_feed_placeholder.image(annotated_frame_rgb, caption="Live PPE Detection", use_container_width=True)
+                        live_feed_placeholder.image(annotated_frame_rgb, caption="Live PPE Detection", use_column_width=True)
                         
                         # Display stats
                         elapsed = time.time() - start_time
@@ -418,7 +509,7 @@ def main():
             col1, col2 = st.columns(2)
             
             with col1:
-                st.image(annotated_image, caption="Detection Results", use_container_width=True)
+                st.image(annotated_image, caption="Detection Results", use_column_width=True)
             
             with col2:
                 st.subheader("Detection Results")

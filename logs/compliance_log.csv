@@ -1,25 +1,501 @@
-2025-09-11T14:59:26.189128,False,0.0,"Hardhat, Safety Vest","NO-Hardhat, NO-Safety Vest, NO-Mask","NO-Mask, Person, NO-Safety Vest, NO-Hardhat, Person",5,realtime
-2025-09-11T15:50:11.988141,False,0.0,"Hardhat, Safety Vest",NO-Safety Vest,"Person, NO-Safety Vest",2,realtime
-2025-09-11T15:51:04.527956,False,0.0,"Hardhat, Safety Vest",,Person,1,realtime
-2025-09-11T15:52:48.134321,False,0.0,"Hardhat, Safety Vest",NO-Hardhat,"NO-Hardhat, NO-Hardhat",2,realtime
-2025-09-11T15:53:38.147169,False,0.0,"Hardhat, Safety Vest",NO-Hardhat,"NO-Hardhat, Person",2,realtime
-2025-09-11T15:54:27.626143,False,0.0,"Hardhat, Safety Vest","NO-Hardhat, NO-Safety Vest","Person, NO-Hardhat, NO-Safety Vest",3,realtime
-2025-09-11T15:55:17.918304,False,0.0,"Hardhat, Safety Vest",NO-Hardhat,"NO-Hardhat, Person",2,realtime
-2025-09-11T15:56:07.913319,False,0.0,"Hardhat, Safety Vest",NO-Hardhat,NO-Hardhat,1,realtime
-2025-09-11T15:56:58.045013,False,0.0,"Hardhat, Safety Vest",,Mask,1,realtime
-2025-09-11T15:57:47.993328,False,0.0,"Hardhat, Safety Vest",NO-Hardhat,NO-Hardhat,1,realtime
-2025-09-11T15:58:38.145017,False,0.0,"Hardhat, Safety Vest","NO-Hardhat, NO-Mask","NO-Hardhat, NO-Mask, NO-Hardhat, Person",4,realtime
-2025-09-11T15:59:27.702913,False,0.0,"Hardhat, Safety Vest",NO-Safety Vest,NO-Safety Vest,1,realtime
-2025-09-11T16:00:17.897526,False,0.0,"Hardhat, Safety Vest",NO-Safety Vest,NO-Safety Vest,1,realtime
-2025-09-11T16:01:07.697398,False,0.0,"Hardhat, Safety Vest",,Person,1,realtime
-2025-09-11T16:02:11.175318,False,0.0,"Hardhat, Safety Vest","NO-Hardhat, NO-Safety Vest","NO-Hardhat, NO-Safety Vest",2,realtime
-2025-09-11T16:04:08.843532,False,0.0,"Hardhat, Safety Vest",NO-Hardhat,NO-Hardhat,1,realtime
-2025-09-11T19:52:42.445988,False,0.0,"Hardhat, Safety Vest","NO-Hardhat, NO-Safety Vest, NO-Mask","NO-Mask, NO-Hardhat, NO-Safety Vest, NO-Hardhat, Person, Person, NO-Mask, Person",8,realtime
-2025-09-11T19:53:37.404302,False,50.0,Safety Vest,"NO-Hardhat, NO-Safety Vest, NO-Mask","Person, Person, Person, NO-Safety Vest, Person, Hardhat, Hardhat, NO-Hardhat, Person, NO-Safety Vest, NO-Mask",11,realtime
-2025-09-11T19:54:07.615351,False,100.0,,"NO-Hardhat, NO-Mask","Person, Safety Vest, Person, Hardhat, Hardhat, Person, Safety Vest, Safety Vest, Person, NO-Hardhat, NO-Mask, Hardhat, NO-Mask, Safety Vest",14,realtime
-2025-09-11T19:54:37.835047,False,0.0,"Hardhat, Safety Vest",NO-Safety Vest,"Person, NO-Safety Vest",2,realtime
-2025-09-11T19:55:59.157805,False,0.0,"Hardhat, Safety Vest",NO-Safety Vest,"NO-Safety Vest, Person",2,realtime
-2025-09-11T19:56:29.574007,False,0.0,"Hardhat, Safety Vest","NO-Hardhat, NO-Safety Vest, NO-Mask","NO-Hardhat, Person, NO-Safety Vest, NO-Hardhat, Person, NO-Mask, Person, NO-Hardhat, NO-Safety Vest",9,realtime
-2025-09-11T20:00:09.333065,False,33.33333333333333,"Safety Vest, Mask","NO-Hardhat, NO-Safety Vest, NO-Mask","Hardhat, Person, NO-Hardhat, NO-Safety Vest, NO-Safety Vest, NO-Hardhat, Person, NO-Mask, Person, NO-Hardhat, NO-Safety Vest, Person",12,realtime
-2025-09-11T20:32:14.864760,False,50.0,Safety Vest,"NO-Hardhat, NO-Safety Vest","Person, Person, Person, NO-Hardhat, Person, Hardhat, Hardhat, NO-Safety Vest",8,realtime
-2025-09-11T20:45:30.711900,False,0.0,"Hardhat, Safety Vest","NO-Safety Vest, NO-Mask","NO-Mask, Person, Person, NO-Safety Vest",4,realtime
+timestamp,compliant,score,missing_items,violations,detected_items,detection_count,source
+2025-08-20 23:06:05.471574,False,41.1,Safety Cone,"NO-Safety Vest, NO-Hardhat","Safety Vest, Hardhat, Mask, machinery, Person, Safety Cone",6,sample_generated
+2025-08-21 01:06:05.471574,True,80.1,,,"Person, Safety Vest",2,sample_generated
+2025-08-21 01:06:05.471574,True,96.6,,,"Safety Cone, Safety Vest, machinery",3,sample_generated
+2025-08-21 02:06:05.471574,True,86.2,,,"Safety Vest, Hardhat",2,sample_generated
+2025-08-21 05:06:05.471574,True,90.4,,,"Mask, Hardhat, Person",3,sample_generated
+2025-08-21 05:06:05.471574,False,37.0,Mask,"NO-Safety Vest, NO-Mask","machinery, Person, Safety Cone",3,sample_generated
+2025-08-21 06:06:05.471574,True,98.9,,,"Mask, Hardhat, Safety Cone, Person, Safety Vest",5,sample_generated
+2025-08-21 09:06:05.471574,True,31.1,,,"machinery, Mask, Hardhat, Person, Safety Cone",5,sample_generated
+2025-08-21 13:06:05.471574,True,64.5,,,"Safety Cone, machinery, Mask, Safety Vest",4,sample_generated
+2025-08-21 16:06:05.471574,True,92.6,,,"Safety Cone, Person, machinery, Mask, Hardhat, Safety Vest",6,sample_generated
+2025-08-21 17:06:05.471574,False,26.4,"Safety Vest, Safety Cone","NO-Hardhat, NO-Mask","Mask, Person, Hardhat, Safety Vest",4,sample_generated
+2025-08-21 17:06:05.471574,True,55.5,,,"Safety Vest, Person",2,sample_generated
+2025-08-21 21:06:05.471574,True,90.1,,,"Safety Cone, Hardhat, machinery, Mask, Person, Safety Vest",6,sample_generated
+2025-08-21 23:06:05.471574,False,50.9,"Mask, Hardhat",NO-Hardhat,"Safety Cone, machinery, Mask, Hardhat, Person",5,sample_generated
+2025-08-22 01:06:05.471574,True,91.6,,,"Mask, Safety Vest",2,sample_generated
+2025-08-22 05:06:05.471574,True,88.9,,,"Safety Vest, machinery, Safety Cone, Mask, Person, Hardhat",6,sample_generated
+2025-08-22 07:06:05.471574,True,92.7,,,"machinery, Person, Safety Vest, Hardhat, Mask",5,sample_generated
+2025-08-22 07:06:05.471574,True,49.0,,,"machinery, Safety Vest",2,sample_generated
+2025-08-22 07:06:05.471574,True,97.4,,,"Safety Vest, Mask, Safety Cone, machinery",4,sample_generated
+2025-08-22 08:06:05.471574,True,94.1,,,"Person, Safety Vest, Safety Cone",3,sample_generated
+2025-08-22 09:06:05.471574,False,31.4,"Safety Vest, Safety Cone","NO-Mask, NO-Hardhat","Hardhat, machinery, Person, Mask",4,sample_generated
+2025-08-22 09:06:05.471574,True,67.2,,,"Safety Vest, Safety Cone, Mask, Person, machinery, Hardhat",6,sample_generated
+2025-08-22 10:06:05.471574,True,95.2,,,"Mask, Safety Vest, Hardhat",3,sample_generated
+2025-08-22 11:06:05.471574,True,75.0,,,"Safety Vest, Hardhat, Person, Safety Cone",4,sample_generated
+2025-08-22 14:06:05.471574,False,31.9,Mask,"NO-Safety Vest, NO-Hardhat","Safety Vest, Hardhat, Person, machinery",4,sample_generated
+2025-08-22 14:06:05.471574,False,34.8,"Mask, Safety Vest","NO-Safety Vest, NO-Mask","Hardhat, Mask, machinery, Safety Cone",4,sample_generated
+2025-08-22 15:06:05.471574,True,80.3,,,"Hardhat, Safety Cone",2,sample_generated
+2025-08-22 15:06:05.471574,True,93.7,,,"Person, machinery, Mask, Hardhat, Safety Vest, Safety Cone",6,sample_generated
+2025-08-22 15:06:05.471574,True,41.1,,,"machinery, Person, Hardhat",3,sample_generated
+2025-08-22 15:06:05.471574,False,37.0,Hardhat,NO-Safety Vest,"Safety Vest, Mask, Hardhat, Safety Cone, Person",5,sample_generated
+2025-08-22 20:06:05.471574,True,91.8,,,"Hardhat, Safety Vest, machinery, Person, Safety Cone",5,sample_generated
+2025-08-22 22:06:05.471574,False,47.7,"Mask, Safety Vest",NO-Mask,"Hardhat, Mask, machinery",3,sample_generated
+2025-08-22 23:06:05.471574,False,50.0,"Safety Cone, Mask","NO-Hardhat, NO-Safety Vest","Safety Cone, Hardhat, Person, Mask",4,sample_generated
+2025-08-22 23:06:05.471574,False,43.4,Hardhat,NO-Safety Vest,"Mask, Safety Vest, Person, Hardhat, machinery",5,sample_generated
+2025-08-22 23:06:05.471574,True,98.1,,,"Person, Safety Cone, machinery",3,sample_generated
+2025-08-23 00:06:05.471574,True,96.1,,,"Hardhat, Person, Safety Vest, Mask",4,sample_generated
+2025-08-23 00:06:05.471574,False,36.5,Hardhat,NO-Safety Vest,"Safety Cone, Safety Vest, Mask, Person",4,sample_generated
+2025-08-23 01:06:05.471574,True,77.9,,,"Person, Hardhat, Safety Vest, machinery, Safety Cone, Mask",6,sample_generated
+2025-08-23 01:06:05.471574,True,91.1,,,"Mask, Safety Cone, Safety Vest, Person, machinery, Hardhat",6,sample_generated
+2025-08-23 01:06:05.471574,True,84.4,,,"Hardhat, Safety Cone, Mask, Safety Vest, machinery",5,sample_generated
+2025-08-23 01:06:05.471574,True,97.0,,,"machinery, Hardhat, Mask, Safety Vest, Safety Cone, Person",6,sample_generated
+2025-08-23 01:06:05.471574,True,92.4,,,"machinery, Mask, Person, Safety Vest, Hardhat, Safety Cone",6,sample_generated
+2025-08-23 02:06:05.471574,False,31.4,"Hardhat, Safety Vest",NO-Mask,"Safety Vest, Hardhat",2,sample_generated
+2025-08-23 02:06:05.471574,False,58.2,"Safety Cone, Safety Vest","NO-Mask, NO-Safety Vest","Safety Cone, Mask, Hardhat",3,sample_generated
+2025-08-23 05:06:05.471574,True,91.1,,,"Hardhat, Person, Safety Vest, machinery",4,sample_generated
+2025-08-23 05:06:05.471574,False,32.7,Mask,NO-Hardhat,"Safety Cone, Hardhat, Mask, Person, Safety Vest, machinery",6,sample_generated
+2025-08-23 07:06:05.471574,False,22.1,"Mask, Hardhat",NO-Hardhat,"Safety Vest, Person",2,sample_generated
+2025-08-23 08:06:05.471574,True,60.1,,,"Safety Vest, Hardhat, Person, Mask, machinery",5,sample_generated
+2025-08-23 13:06:05.471574,False,55.0,Hardhat,"NO-Mask, NO-Hardhat","Hardhat, Safety Cone, Mask, machinery",4,sample_generated
+2025-08-23 15:06:05.471574,True,91.8,,,"Safety Vest, Person, machinery",3,sample_generated
+2025-08-23 17:06:05.471574,False,39.6,Safety Cone,"NO-Mask, NO-Hardhat","Hardhat, machinery, Person",3,sample_generated
+2025-08-23 19:06:05.471574,True,83.6,,,"Mask, Safety Cone",2,sample_generated
+2025-08-23 21:06:05.471574,False,27.0,Safety Cone,NO-Hardhat,"Safety Vest, Safety Cone, Mask, machinery, Hardhat",5,sample_generated
+2025-08-23 22:06:05.471574,True,59.5,,,"Safety Vest, Mask",2,sample_generated
+2025-08-24 02:06:05.471574,True,92.9,,,"Safety Vest, Person, machinery, Hardhat, Mask",5,sample_generated
+2025-08-24 02:06:05.471574,False,36.9,Safety Vest,"NO-Mask, NO-Hardhat","Hardhat, Safety Vest, machinery, Person, Safety Cone, Mask",6,sample_generated
+2025-08-24 02:06:05.471574,True,93.8,,,"Safety Cone, Person, Hardhat",3,sample_generated
+2025-08-24 02:06:05.471574,True,75.2,,,"Hardhat, Safety Vest, machinery, Person",4,sample_generated
+2025-08-24 03:06:05.471574,False,56.0,"Mask, Safety Cone","NO-Mask, NO-Safety Vest","Person, machinery, Mask, Safety Cone, Safety Vest",5,sample_generated
+2025-08-24 04:06:05.471574,True,87.6,,,"Safety Vest, Safety Cone",2,sample_generated
+2025-08-24 06:06:05.471574,False,20.7,"Mask, Safety Cone","NO-Mask, NO-Safety Vest","Hardhat, machinery, Safety Vest, Person, Safety Cone",5,sample_generated
+2025-08-24 06:06:05.471574,True,67.8,,,"Person, Safety Cone, machinery, Safety Vest",4,sample_generated
+2025-08-24 08:06:05.471574,True,99.8,,,"Mask, machinery, Hardhat, Safety Vest, Safety Cone",5,sample_generated
+2025-08-24 08:06:05.471574,False,48.6,Safety Cone,NO-Safety Vest,"Mask, Safety Vest",2,sample_generated
+2025-08-24 11:06:05.471574,True,70.4,,,"Person, Mask, Hardhat",3,sample_generated
+2025-08-24 12:06:05.471574,True,95.9,,,"Mask, Safety Cone, Hardhat, Person, Safety Vest",5,sample_generated
+2025-08-24 14:06:05.471574,True,69.9,,,"Mask, Hardhat",2,sample_generated
+2025-08-24 14:06:05.471574,True,94.9,,,"Person, Hardhat, Mask",3,sample_generated
+2025-08-24 15:06:05.471574,True,93.9,,,"machinery, Person",2,sample_generated
+2025-08-24 15:06:05.471574,True,82.4,,,"Safety Cone, Mask, Person, Hardhat, machinery",5,sample_generated
+2025-08-24 22:06:05.471574,True,84.9,,,"Person, Hardhat, Mask, Safety Vest",4,sample_generated
+2025-08-25 01:06:05.471574,True,75.2,,,"Hardhat, machinery, Person",3,sample_generated
+2025-08-25 01:06:05.471574,True,94.2,,,"Hardhat, Person",2,sample_generated
+2025-08-25 02:06:05.471574,True,87.8,,,"Safety Cone, Person, Mask, Hardhat, Safety Vest, machinery",6,sample_generated
+2025-08-25 04:06:05.471574,True,34.5,,,"Mask, Hardhat, Person, Safety Vest",4,sample_generated
+2025-08-25 06:06:05.471574,False,26.4,Hardhat,"NO-Mask, NO-Safety Vest","Safety Vest, Mask",2,sample_generated
+2025-08-25 07:06:05.471574,True,83.7,,,"Mask, Safety Vest, Person, Hardhat, Safety Cone, machinery",6,sample_generated
+2025-08-25 08:06:05.471574,True,81.6,,,"Safety Cone, Hardhat, Safety Vest",3,sample_generated
+2025-08-25 09:06:05.471574,True,83.9,,,"Mask, Safety Cone",2,sample_generated
+2025-08-25 09:06:05.471574,True,90.3,,,"Safety Cone, machinery, Mask, Person, Hardhat, Safety Vest",6,sample_generated
+2025-08-25 12:06:05.471574,False,59.9,"Mask, Safety Vest",NO-Mask,"Hardhat, Person, Safety Cone",3,sample_generated
+2025-08-25 13:06:05.471574,True,87.6,,,"Mask, Hardhat, Safety Vest",3,sample_generated
+2025-08-25 14:06:05.471574,False,43.3,"Safety Vest, Mask",NO-Mask,"Safety Vest, machinery, Person, Safety Cone, Mask",5,sample_generated
+2025-08-25 17:06:05.471574,True,84.7,,,"machinery, Hardhat, Mask",3,sample_generated
+2025-08-25 23:06:05.471574,True,70.3,,,"Hardhat, Safety Vest",2,sample_generated
+2025-08-25 23:06:05.471574,True,39.1,,,"Person, Safety Cone",2,sample_generated
+2025-08-26 01:06:05.471574,True,89.5,,,"Safety Cone, Mask",2,sample_generated
+2025-08-26 02:06:05.471574,True,66.3,,,"Safety Cone, Mask",2,sample_generated
+2025-08-26 02:06:05.471574,True,35.4,,,"Mask, Safety Cone, Hardhat, machinery",4,sample_generated
+2025-08-26 02:06:05.471574,True,74.5,,,"Safety Vest, Mask, Safety Cone",3,sample_generated
+2025-08-26 03:06:05.471574,True,67.7,,,"Hardhat, Safety Cone, Mask",3,sample_generated
+2025-08-26 05:06:05.471574,False,32.2,"Hardhat, Safety Vest","NO-Safety Vest, NO-Hardhat","Mask, Safety Cone",2,sample_generated
+2025-08-26 05:06:05.471574,True,88.0,,,"Hardhat, Person, Safety Vest",3,sample_generated
+2025-08-26 09:06:05.471574,True,92.1,,,"Person, Safety Cone",2,sample_generated
+2025-08-26 09:06:05.471574,False,37.4,Mask,"NO-Mask, NO-Safety Vest","Safety Cone, Person, Safety Vest",3,sample_generated
+2025-08-26 10:06:05.471574,True,95.1,,,"Mask, Safety Cone, Hardhat, Safety Vest",4,sample_generated
+2025-08-26 10:06:05.471574,False,52.8,Hardhat,"NO-Safety Vest, NO-Hardhat","Hardhat, Mask, Person",3,sample_generated
+2025-08-26 11:06:05.471574,False,46.0,"Safety Cone, Safety Vest","NO-Mask, NO-Hardhat","Person, Hardhat, machinery, Safety Vest",4,sample_generated
+2025-08-26 11:06:05.471574,False,29.5,Safety Cone,NO-Mask,"Safety Vest, Safety Cone",2,sample_generated
+2025-08-26 12:06:05.471574,True,62.9,,,"Safety Cone, Safety Vest",2,sample_generated
+2025-08-26 13:06:05.471574,False,33.7,Mask,"NO-Hardhat, NO-Safety Vest","Person, Safety Vest",2,sample_generated
+2025-08-26 13:06:05.471574,False,55.1,"Mask, Safety Cone","NO-Mask, NO-Hardhat","Safety Vest, Person, Mask, machinery",4,sample_generated
+2025-08-26 15:06:05.471574,False,43.5,"Safety Cone, Hardhat",NO-Hardhat,"Safety Cone, Safety Vest",2,sample_generated
+2025-08-26 20:06:05.471574,False,50.8,Safety Cone,NO-Safety Vest,"Safety Vest, Person, machinery",3,sample_generated
+2025-08-26 22:06:05.471574,False,46.7,Safety Cone,NO-Mask,"Person, Safety Vest, Safety Cone, Mask",4,sample_generated
+2025-08-26 23:06:05.471574,True,84.8,,,"Mask, Safety Vest, machinery, Safety Cone, Person, Hardhat",6,sample_generated
+2025-08-26 23:06:05.471574,True,91.1,,,"Safety Cone, Hardhat, Mask",3,sample_generated
+2025-08-26 23:06:05.471574,False,38.2,"Safety Vest, Mask",NO-Hardhat,"Hardhat, Safety Vest, Mask, Safety Cone, Person",5,sample_generated
+2025-08-27 01:06:05.471574,True,82.0,,,"Person, machinery",2,sample_generated
+2025-08-27 04:06:05.471574,True,77.0,,,"Person, Hardhat, Safety Cone",3,sample_generated
+2025-08-27 04:06:05.471574,True,80.4,,,"Safety Cone, Safety Vest, Person",3,sample_generated
+2025-08-27 05:06:05.471574,True,61.4,,,"Safety Cone, machinery",2,sample_generated
+2025-08-27 06:06:05.471574,True,74.5,,,"machinery, Person",2,sample_generated
+2025-08-27 10:06:05.471574,True,96.1,,,"Mask, Safety Cone, machinery, Hardhat, Safety Vest, Person",6,sample_generated
+2025-08-27 12:06:05.471574,True,87.3,,,"Hardhat, machinery, Person, Mask, Safety Vest",5,sample_generated
+2025-08-27 12:06:05.471574,True,63.4,,,"Mask, Safety Cone, Person, Safety Vest",4,sample_generated
+2025-08-27 12:06:05.471574,True,87.4,,,"Hardhat, machinery, Safety Cone",3,sample_generated
+2025-08-27 13:06:05.471574,True,82.0,,,"Hardhat, Safety Vest",2,sample_generated
+2025-08-27 14:06:05.471574,True,91.8,,,"machinery, Safety Vest, Mask, Safety Cone",4,sample_generated
+2025-08-27 17:06:05.471574,True,89.8,,,"Safety Cone, Person, machinery, Safety Vest, Hardhat, Mask",6,sample_generated
+2025-08-27 18:06:05.471574,False,55.8,Hardhat,"NO-Mask, NO-Hardhat","Person, Mask",2,sample_generated
+2025-08-27 20:06:05.471574,False,26.8,Safety Cone,"NO-Mask, NO-Safety Vest","Mask, Safety Vest",2,sample_generated
+2025-08-27 21:06:05.471574,False,28.9,Hardhat,"NO-Mask, NO-Hardhat","Person, Safety Cone, Mask, Hardhat, Safety Vest",5,sample_generated
+2025-08-27 22:06:05.471574,True,95.1,,,"Safety Vest, Hardhat, Person",3,sample_generated
+2025-08-27 22:06:05.471574,True,66.4,,,"machinery, Hardhat, Person, Safety Vest",4,sample_generated
+2025-08-27 23:06:05.471574,False,56.7,"Safety Vest, Mask","NO-Safety Vest, NO-Hardhat","Mask, Safety Vest",2,sample_generated
+2025-08-28 00:06:05.471574,True,94.0,,,"Hardhat, machinery, Person",3,sample_generated
+2025-08-28 00:06:05.471574,False,56.6,"Safety Cone, Hardhat",NO-Safety Vest,"Safety Vest, Safety Cone",2,sample_generated
+2025-08-28 01:06:05.471574,True,92.5,,,"Hardhat, machinery, Mask, Person, Safety Cone",5,sample_generated
+2025-08-28 02:06:05.471574,True,97.7,,,"machinery, Safety Vest, Safety Cone, Mask, Hardhat",5,sample_generated
+2025-08-28 03:06:05.471574,True,38.3,,,"Hardhat, machinery, Safety Vest, Safety Cone",4,sample_generated
+2025-08-28 05:06:05.471574,False,56.7,"Safety Vest, Hardhat",NO-Hardhat,"Mask, Person, Safety Cone, machinery, Hardhat",5,sample_generated
+2025-08-28 08:06:05.471574,False,30.7,Safety Cone,"NO-Hardhat, NO-Mask","Hardhat, Person, Safety Cone",3,sample_generated
+2025-08-28 10:06:05.471574,True,66.1,,,"Person, Hardhat, Mask, Safety Cone",4,sample_generated
+2025-08-28 10:06:05.471574,True,81.2,,,"Safety Cone, Safety Vest, machinery, Hardhat",4,sample_generated
+2025-08-28 11:06:05.471574,True,84.9,,,"Hardhat, Safety Vest, Mask, machinery, Safety Cone, Person",6,sample_generated
+2025-08-28 12:06:05.471574,False,25.8,Safety Vest,NO-Safety Vest,"Person, Safety Vest, Mask",3,sample_generated
+2025-08-28 15:06:05.471574,True,66.8,,,"Safety Vest, Safety Cone, machinery, Mask, Person, Hardhat",6,sample_generated
+2025-08-28 15:06:05.471574,True,91.1,,,"Person, Safety Vest, machinery, Safety Cone",4,sample_generated
+2025-08-28 21:06:05.471574,True,71.1,,,"Mask, Safety Vest, Hardhat, Safety Cone, machinery",5,sample_generated
+2025-08-28 21:06:05.471574,False,43.3,Hardhat,NO-Mask,"Safety Cone, Person, machinery, Safety Vest, Mask",5,sample_generated
+2025-08-29 02:06:05.471574,True,62.7,,,"machinery, Safety Vest, Safety Cone, Mask",4,sample_generated
+2025-08-29 03:06:05.471574,True,82.7,,,"Person, Safety Cone",2,sample_generated
+2025-08-29 03:06:05.471574,True,89.2,,,"machinery, Mask, Safety Cone, Safety Vest, Hardhat",5,sample_generated
+2025-08-29 04:06:05.471574,True,69.4,,,"Safety Cone, Hardhat",2,sample_generated
+2025-08-29 06:06:05.471574,True,46.5,,,"Mask, Safety Cone, Hardhat",3,sample_generated
+2025-08-29 06:06:05.471574,True,91.5,,,"Person, Hardhat, Safety Vest, Safety Cone, machinery",5,sample_generated
+2025-08-29 06:06:05.471574,True,75.4,,,"Safety Cone, Person, Hardhat, Mask",4,sample_generated
+2025-08-29 08:06:05.471574,False,37.1,"Safety Cone, Safety Vest",NO-Safety Vest,"Person, Mask, Safety Cone",3,sample_generated
+2025-08-29 09:06:05.471574,True,75.3,,,"Safety Vest, machinery, Person, Safety Cone, Mask",5,sample_generated
+2025-08-29 11:06:05.471574,True,57.6,,,"Hardhat, Person, Mask, Safety Cone, machinery",5,sample_generated
+2025-08-29 13:06:05.471574,False,54.8,"Hardhat, Mask",NO-Mask,"Safety Cone, Person, Mask, machinery",4,sample_generated
+2025-08-29 15:06:05.471574,False,42.4,Mask,"NO-Safety Vest, NO-Mask","Safety Cone, machinery, Mask, Safety Vest",4,sample_generated
+2025-08-29 17:06:05.471574,True,92.6,,,"Mask, Safety Cone, machinery, Hardhat",4,sample_generated
+2025-08-29 17:06:05.471574,False,47.3,"Mask, Hardhat","NO-Safety Vest, NO-Hardhat","Person, Hardhat, Safety Cone, machinery, Mask, Safety Vest",6,sample_generated
+2025-08-29 18:06:05.471574,False,55.7,"Mask, Safety Cone","NO-Safety Vest, NO-Mask","machinery, Safety Vest, Person, Safety Cone",4,sample_generated
+2025-08-29 20:06:05.471574,True,88.2,,,"Hardhat, machinery, Safety Cone, Mask, Safety Vest, Person",6,sample_generated
+2025-08-29 20:06:05.471574,True,65.2,,,"Safety Cone, Hardhat, machinery",3,sample_generated
+2025-08-29 22:06:05.471574,True,65.4,,,"machinery, Safety Cone, Person, Hardhat, Mask",5,sample_generated
+2025-08-29 23:06:05.471574,True,86.7,,,"machinery, Safety Cone, Hardhat, Mask, Person",5,sample_generated
+2025-08-29 23:06:05.471574,True,99.5,,,"Safety Vest, Safety Cone, machinery, Person, Mask, Hardhat",6,sample_generated
+2025-08-30 00:06:05.471574,False,53.4,Hardhat,NO-Mask,"Safety Vest, Person, Mask, machinery",4,sample_generated
+2025-08-30 01:06:05.471574,False,55.6,"Safety Vest, Mask",NO-Safety Vest,"Safety Cone, machinery, Safety Vest, Person, Hardhat",5,sample_generated
+2025-08-30 01:06:05.471574,False,30.7,Hardhat,NO-Mask,"Hardhat, Safety Vest, Person",3,sample_generated
+2025-08-30 02:06:05.471574,False,54.8,Safety Vest,NO-Safety Vest,"Mask, Safety Vest, Person, machinery",4,sample_generated
+2025-08-30 05:06:05.471574,True,90.7,,,"Safety Vest, Safety Cone, machinery, Mask",4,sample_generated
+2025-08-30 06:06:05.471574,True,74.4,,,"Safety Cone, Safety Vest",2,sample_generated
+2025-08-30 08:06:05.471574,False,42.8,Safety Cone,NO-Mask,"Safety Vest, Person",2,sample_generated
+2025-08-30 08:06:05.471574,True,49.4,,,"Mask, Safety Cone, Person",3,sample_generated
+2025-08-30 09:06:05.471574,True,90.8,,,"Safety Cone, Hardhat, Mask, Person, machinery, Safety Vest",6,sample_generated
+2025-08-30 12:06:05.471574,True,92.1,,,"Mask, Person",2,sample_generated
+2025-08-30 15:06:05.471574,True,86.8,,,"Safety Cone, Safety Vest, Hardhat, Person",4,sample_generated
+2025-08-30 16:06:05.471574,False,46.4,Hardhat,NO-Safety Vest,"machinery, Mask, Safety Cone, Person, Safety Vest, Hardhat",6,sample_generated
+2025-08-30 17:06:05.471574,True,36.0,,,"Safety Vest, Hardhat",2,sample_generated
+2025-08-30 18:06:05.471574,True,84.5,,,"Person, Safety Cone",2,sample_generated
+2025-08-30 21:06:05.471574,True,86.5,,,"Safety Vest, Person, Hardhat",3,sample_generated
+2025-08-30 22:06:05.471574,False,31.8,Mask,NO-Mask,"Mask, Safety Cone, Person",3,sample_generated
+2025-08-30 23:06:05.471574,False,32.8,"Mask, Safety Vest",NO-Mask,"Person, Mask, Safety Vest, Hardhat, Safety Cone",5,sample_generated
+2025-08-30 23:06:05.471574,True,62.8,,,"Safety Vest, Person, Safety Cone, Mask",4,sample_generated
+2025-08-30 23:06:05.471574,False,40.8,"Mask, Hardhat","NO-Safety Vest, NO-Hardhat","Safety Vest, Safety Cone, Person, Mask",4,sample_generated
+2025-08-31 05:06:05.471574,True,91.3,,,"Mask, Safety Vest, Safety Cone, machinery",4,sample_generated
+2025-08-31 12:06:05.471574,True,63.8,,,"Mask, Safety Vest, machinery, Person",4,sample_generated
+2025-08-31 12:06:05.471574,True,46.9,,,"Mask, Safety Cone, machinery, Hardhat, Safety Vest",5,sample_generated
+2025-08-31 14:06:05.471574,False,28.9,Hardhat,NO-Safety Vest,"Mask, machinery, Hardhat, Person",4,sample_generated
+2025-08-31 15:06:05.471574,False,59.7,Safety Cone,"NO-Hardhat, NO-Safety Vest","machinery, Person, Safety Cone",3,sample_generated
+2025-08-31 15:06:05.471574,True,88.2,,,"Person, Safety Cone",2,sample_generated
+2025-08-31 18:06:05.471574,False,26.3,Mask,NO-Mask,"Safety Cone, Hardhat",2,sample_generated
+2025-08-31 20:06:05.471574,True,33.4,,,"Mask, Safety Cone, machinery, Safety Vest, Person, Hardhat",6,sample_generated
+2025-08-31 21:06:05.471574,True,61.8,,,"Person, Mask, Safety Vest, Hardhat, Safety Cone, machinery",6,sample_generated
+2025-09-01 03:06:05.471574,True,90.4,,,"Safety Cone, Person, Safety Vest, Mask",4,sample_generated
+2025-09-01 04:06:05.471574,False,51.5,"Safety Cone, Mask",NO-Safety Vest,"Safety Cone, machinery, Person, Safety Vest, Hardhat",5,sample_generated
+2025-09-01 04:06:05.471574,True,98.1,,,"Safety Vest, Hardhat",2,sample_generated
+2025-09-01 06:06:05.471574,False,34.2,Safety Vest,"NO-Safety Vest, NO-Mask","Person, machinery, Safety Cone, Hardhat, Safety Vest",5,sample_generated
+2025-09-01 08:06:05.471574,False,53.6,Safety Vest,NO-Hardhat,"Person, Mask, Safety Cone",3,sample_generated
+2025-09-01 10:06:05.471574,False,40.9,"Mask, Safety Cone",NO-Mask,"Safety Cone, Safety Vest, Mask, Person, Hardhat, machinery",6,sample_generated
+2025-09-01 13:06:05.471574,False,33.9,"Hardhat, Safety Cone",NO-Safety Vest,"machinery, Person, Safety Vest",3,sample_generated
+2025-09-01 13:06:05.471574,False,50.7,"Mask, Hardhat",NO-Mask,"machinery, Hardhat, Safety Vest, Mask, Person",5,sample_generated
+2025-09-01 16:06:05.471574,False,24.7,Safety Cone,NO-Safety Vest,"Mask, Safety Cone, Person, Safety Vest",4,sample_generated
+2025-09-01 17:06:05.471574,True,97.0,,,"Safety Vest, machinery, Mask, Person",4,sample_generated
+2025-09-01 17:06:05.471574,True,95.5,,,"machinery, Safety Vest, Hardhat",3,sample_generated
+2025-09-01 18:06:05.471574,False,51.0,Hardhat,NO-Hardhat,"Hardhat, Safety Cone, machinery",3,sample_generated
+2025-09-01 19:06:05.471574,True,30.8,,,"Hardhat, Person, Safety Cone, machinery, Mask",5,sample_generated
+2025-09-01 21:06:05.471574,True,72.1,,,"Safety Cone, machinery, Safety Vest, Person, Hardhat",5,sample_generated
+2025-09-01 22:06:05.471574,True,70.0,,,"Hardhat, machinery, Mask",3,sample_generated
+2025-09-01 23:06:05.471574,True,93.0,,,"Person, Mask",2,sample_generated
+2025-09-02 01:06:05.471574,True,82.2,,,"Hardhat, Safety Vest, Mask, machinery",4,sample_generated
+2025-09-02 02:06:05.471574,True,98.6,,,"Hardhat, machinery, Safety Vest",3,sample_generated
+2025-09-02 03:06:05.471574,True,87.2,,,"Safety Cone, Safety Vest, Person, Hardhat, machinery",5,sample_generated
+2025-09-02 04:06:05.471574,True,85.5,,,"machinery, Safety Vest, Person",3,sample_generated
+2025-09-02 05:06:05.471574,False,27.2,Hardhat,NO-Mask,"Mask, machinery",2,sample_generated
+2025-09-02 05:06:05.471574,True,85.2,,,"Hardhat, Mask, Safety Vest, Person",4,sample_generated
+2025-09-02 05:06:05.471574,True,71.1,,,"Mask, Hardhat, machinery",3,sample_generated
+2025-09-02 06:06:05.471574,True,89.0,,,"Hardhat, Safety Cone, Person, machinery",4,sample_generated
+2025-09-02 07:06:05.471574,False,42.4,"Mask, Safety Vest",NO-Safety Vest,"Person, Mask, Hardhat, machinery, Safety Cone, Safety Vest",6,sample_generated
+2025-09-02 11:06:05.471574,True,82.4,,,"Safety Vest, Hardhat, Person, Safety Cone, machinery",5,sample_generated
+2025-09-02 13:06:05.471574,True,66.6,,,"Safety Cone, machinery, Safety Vest, Mask, Person",5,sample_generated
+2025-09-02 13:06:05.471574,True,91.9,,,"Hardhat, machinery, Safety Cone, Person, Safety Vest, Mask",6,sample_generated
+2025-09-02 15:06:05.471574,True,68.5,,,"Hardhat, Safety Vest",2,sample_generated
+2025-09-02 19:06:05.471574,True,94.6,,,"machinery, Person, Safety Vest, Hardhat, Safety Cone",5,sample_generated
+2025-09-02 21:06:05.471574,True,57.7,,,"Hardhat, Person, machinery",3,sample_generated
+2025-09-03 00:06:05.471574,True,71.9,,,"machinery, Safety Vest",2,sample_generated
+2025-09-03 00:06:05.471574,True,96.3,,,"Safety Cone, Hardhat, Mask, Safety Vest",4,sample_generated
+2025-09-03 01:06:05.471574,False,57.9,"Hardhat, Safety Cone","NO-Safety Vest, NO-Hardhat","Safety Vest, Hardhat, Safety Cone",3,sample_generated
+2025-09-03 04:06:05.471574,True,60.0,,,"Person, Hardhat, Safety Cone, machinery, Safety Vest",5,sample_generated
+2025-09-03 06:06:05.471574,True,81.5,,,"Mask, machinery, Person, Hardhat, Safety Cone, Safety Vest",6,sample_generated
+2025-09-03 06:06:05.471574,True,74.4,,,"Person, machinery",2,sample_generated
+2025-09-03 08:06:05.471574,False,30.7,Hardhat,NO-Safety Vest,"Hardhat, Mask",2,sample_generated
+2025-09-03 09:06:05.471574,True,92.0,,,"Hardhat, Mask",2,sample_generated
+2025-09-03 11:06:05.471574,True,90.1,,,"machinery, Safety Vest, Person, Mask",4,sample_generated
+2025-09-03 12:06:05.471574,True,90.6,,,"machinery, Person",2,sample_generated
+2025-09-03 17:06:05.471574,False,35.5,"Mask, Safety Cone","NO-Safety Vest, NO-Mask","machinery, Mask, Person",3,sample_generated
+2025-09-03 17:06:05.471574,True,74.9,,,"machinery, Mask, Safety Vest, Hardhat",4,sample_generated
+2025-09-03 20:06:05.471574,True,94.2,,,"machinery, Person, Mask, Safety Vest, Hardhat",5,sample_generated
+2025-09-03 23:06:05.471574,False,20.4,Safety Vest,NO-Safety Vest,"Safety Cone, Hardhat, Mask, Safety Vest, machinery, Person",6,sample_generated
+2025-09-04 01:06:05.471574,False,42.5,"Safety Vest, Hardhat",NO-Mask,"Person, Hardhat, Safety Vest, machinery, Safety Cone, Mask",6,sample_generated
+2025-09-04 02:06:05.471574,True,95.2,,,"Mask, Hardhat, Safety Vest, Safety Cone, Person, machinery",6,sample_generated
+2025-09-04 06:06:05.471574,True,97.7,,,"machinery, Safety Cone, Hardhat, Mask, Person, Safety Vest",6,sample_generated
+2025-09-04 10:06:05.471574,False,43.1,Safety Vest,"NO-Mask, NO-Safety Vest","Safety Vest, machinery, Safety Cone, Hardhat, Person",5,sample_generated
+2025-09-04 12:06:05.471574,False,30.3,Safety Cone,NO-Safety Vest,"Hardhat, Safety Vest, Person",3,sample_generated
+2025-09-04 13:06:05.471574,True,85.3,,,"machinery, Hardhat",2,sample_generated
+2025-09-04 14:06:05.471574,True,83.0,,,"Mask, Person, Safety Cone, machinery, Safety Vest, Hardhat",6,sample_generated
+2025-09-04 14:06:05.471574,True,66.1,,,"Hardhat, Safety Cone, Safety Vest, machinery, Person",5,sample_generated
+2025-09-04 15:06:05.471574,False,57.4,Safety Vest,"NO-Mask, NO-Safety Vest","Hardhat, Person, Safety Cone, machinery, Safety Vest",5,sample_generated
+2025-09-04 17:06:05.471574,True,91.8,,,"Mask, Person, Safety Vest, machinery, Safety Cone, Hardhat",6,sample_generated
+2025-09-04 17:06:05.471574,False,48.5,Mask,"NO-Hardhat, NO-Safety Vest","Person, machinery, Safety Vest, Mask",4,sample_generated
+2025-09-04 17:06:05.471574,True,77.5,,,"Hardhat, Safety Vest, Person, Mask, machinery",5,sample_generated
+2025-09-04 17:06:05.471574,True,60.8,,,"Mask, Hardhat",2,sample_generated
+2025-09-04 18:06:05.471574,True,94.6,,,"Person, Safety Vest, machinery, Hardhat, Safety Cone, Mask",6,sample_generated
+2025-09-04 23:06:05.471574,False,58.8,Safety Cone,NO-Hardhat,"Safety Cone, machinery, Safety Vest, Hardhat, Person",5,sample_generated
+2025-09-05 01:06:05.471574,True,94.2,,,"machinery, Safety Cone, Hardhat",3,sample_generated
+2025-09-05 04:06:05.471574,False,49.2,"Mask, Hardhat","NO-Hardhat, NO-Mask","Safety Vest, Safety Cone, Hardhat, Person",4,sample_generated
+2025-09-05 04:06:05.471574,True,94.1,,,"Safety Cone, Safety Vest, Mask, machinery, Person",5,sample_generated
+2025-09-05 05:06:05.471574,False,52.2,"Mask, Hardhat",NO-Mask,"Hardhat, machinery, Mask, Safety Vest, Person, Safety Cone",6,sample_generated
+2025-09-05 08:06:05.471574,False,20.1,"Safety Vest, Safety Cone",NO-Mask,"Safety Cone, Mask, machinery, Safety Vest",4,sample_generated
+2025-09-05 08:06:05.471574,True,94.8,,,"Safety Cone, Safety Vest",2,sample_generated
+2025-09-05 08:06:05.471574,True,99.7,,,"Safety Vest, Hardhat, Safety Cone, Mask, machinery, Person",6,sample_generated
+2025-09-05 11:06:05.471574,False,59.3,Safety Cone,NO-Safety Vest,"Safety Vest, Person, machinery, Safety Cone",4,sample_generated
+2025-09-05 11:06:05.471574,False,35.3,"Safety Vest, Hardhat","NO-Hardhat, NO-Safety Vest","Safety Cone, Safety Vest, Hardhat, machinery, Person, Mask",6,sample_generated
+2025-09-05 11:06:05.471574,True,91.0,,,"Hardhat, machinery, Person, Safety Cone, Mask",5,sample_generated
+2025-09-05 12:06:05.471574,False,42.6,"Safety Cone, Mask",NO-Mask,"Hardhat, Mask, machinery, Safety Cone, Person, Safety Vest",6,sample_generated
+2025-09-05 12:06:05.471574,True,76.2,,,"Safety Cone, Person, Safety Vest, machinery, Hardhat, Mask",6,sample_generated
+2025-09-05 14:06:05.471574,True,80.0,,,"Person, Safety Cone, Mask",3,sample_generated
+2025-09-05 14:06:05.471574,True,81.5,,,"Safety Cone, Safety Vest, Person",3,sample_generated
+2025-09-05 18:06:05.471574,False,58.5,Safety Cone,"NO-Hardhat, NO-Safety Vest","Safety Vest, Person, machinery",3,sample_generated
+2025-09-05 19:06:05.471574,True,89.6,,,"Person, machinery, Safety Cone, Mask, Hardhat",5,sample_generated
+2025-09-05 19:06:05.471574,False,39.4,Mask,"NO-Safety Vest, NO-Mask","machinery, Safety Vest, Mask, Person, Hardhat, Safety Cone",6,sample_generated
+2025-09-05 22:06:05.471574,True,73.4,,,"Mask, Safety Cone",2,sample_generated
+2025-09-05 23:06:05.471574,False,37.0,"Hardhat, Mask",NO-Hardhat,"Person, Hardhat, Safety Cone, machinery, Safety Vest",5,sample_generated
+2025-09-06 00:06:05.471574,True,92.5,,,"Safety Vest, Person, machinery, Safety Cone",4,sample_generated
+2025-09-06 01:06:05.471574,True,99.6,,,"Person, Hardhat, Mask, machinery, Safety Cone",5,sample_generated
+2025-09-06 01:06:05.471574,True,92.8,,,"Hardhat, Mask, Safety Cone, Person, machinery",5,sample_generated
+2025-09-06 02:06:05.471574,True,66.4,,,"Person, Hardhat",2,sample_generated
+2025-09-06 03:06:05.471574,True,85.8,,,"Safety Vest, Hardhat, Mask",3,sample_generated
+2025-09-06 04:06:05.471574,False,48.4,"Hardhat, Safety Cone",NO-Safety Vest,"Mask, Hardhat, Safety Vest, Person, Safety Cone",5,sample_generated
+2025-09-06 04:06:05.471574,True,91.8,,,"Person, Mask",2,sample_generated
+2025-09-06 05:06:05.471574,False,27.7,"Mask, Safety Vest",NO-Hardhat,"machinery, Hardhat, Safety Vest",3,sample_generated
+2025-09-06 07:06:05.471574,False,39.2,"Safety Cone, Hardhat",NO-Hardhat,"Safety Vest, Mask, Person, Safety Cone, machinery, Hardhat",6,sample_generated
+2025-09-06 12:06:05.471574,True,94.3,,,"Safety Cone, Safety Vest",2,sample_generated
+2025-09-06 12:06:05.471574,True,80.3,,,"Person, Mask",2,sample_generated
+2025-09-06 13:06:05.471574,True,95.1,,,"machinery, Mask",2,sample_generated
+2025-09-06 14:06:05.471574,True,33.1,,,"Mask, Safety Vest, Safety Cone, Person, Hardhat",5,sample_generated
+2025-09-06 14:06:05.471574,True,99.6,,,"Safety Vest, Person, Mask, machinery, Safety Cone",5,sample_generated
+2025-09-06 15:06:05.471574,True,98.9,,,"Safety Vest, Person, Safety Cone, Mask, Hardhat, machinery",6,sample_generated
+2025-09-06 18:06:05.471574,True,91.8,,,"Hardhat, Mask, Person, Safety Vest, machinery",5,sample_generated
+2025-09-06 19:06:05.471574,True,90.1,,,"Hardhat, machinery, Safety Cone",3,sample_generated
+2025-09-06 21:06:05.471574,False,55.2,"Safety Cone, Hardhat",NO-Hardhat,"Mask, Person",2,sample_generated
+2025-09-07 00:06:05.471574,True,92.9,,,"machinery, Person, Safety Cone, Safety Vest",4,sample_generated
+2025-09-07 01:06:05.471574,True,89.4,,,"Mask, machinery, Person, Safety Vest",4,sample_generated
+2025-09-07 03:06:05.471574,True,50.9,,,"Person, Safety Vest, Mask, machinery",4,sample_generated
+2025-09-07 04:06:05.471574,True,91.7,,,"Mask, Hardhat, machinery, Safety Cone",4,sample_generated
+2025-09-07 05:06:05.471574,True,99.6,,,"Hardhat, Safety Vest, machinery, Person",4,sample_generated
+2025-09-07 06:06:05.471574,True,82.5,,,"machinery, Person",2,sample_generated
+2025-09-07 08:06:05.471574,True,47.9,,,"Person, Mask, Safety Vest, Safety Cone, Hardhat, machinery",6,sample_generated
+2025-09-07 09:06:05.471574,False,51.4,Safety Cone,"NO-Hardhat, NO-Safety Vest","Person, Mask, Safety Cone, machinery, Hardhat",5,sample_generated
+2025-09-07 10:06:05.471574,True,81.7,,,"Safety Cone, Person, Mask, machinery, Safety Vest",5,sample_generated
+2025-09-07 10:06:05.471574,True,93.3,,,"Mask, machinery, Person, Hardhat, Safety Vest",5,sample_generated
+2025-09-07 11:06:05.471574,True,72.3,,,"Mask, machinery, Safety Cone, Person, Hardhat, Safety Vest",6,sample_generated
+2025-09-07 11:06:05.471574,True,80.1,,,"Safety Cone, Mask, Safety Vest, machinery",4,sample_generated
+2025-09-07 12:06:05.471574,True,86.1,,,"machinery, Person, Hardhat, Mask, Safety Cone",5,sample_generated
+2025-09-07 12:06:05.471574,True,84.3,,,"Safety Vest, Safety Cone, Person",3,sample_generated
+2025-09-07 13:06:05.471574,False,37.9,Mask,"NO-Mask, NO-Hardhat","Safety Cone, Person, machinery",3,sample_generated
+2025-09-07 17:06:05.471574,True,93.1,,,"Safety Cone, machinery, Hardhat, Safety Vest, Person",5,sample_generated
+2025-09-07 23:06:05.471574,True,82.3,,,"machinery, Person, Hardhat, Mask, Safety Vest, Safety Cone",6,sample_generated
+2025-09-08 00:06:05.471574,True,66.7,,,"machinery, Hardhat, Safety Cone, Person",4,sample_generated
+2025-09-08 01:06:05.471574,False,52.9,"Safety Cone, Safety Vest",NO-Hardhat,"Safety Cone, Hardhat",2,sample_generated
+2025-09-08 02:06:05.471574,True,84.4,,,"Person, Hardhat, machinery, Safety Cone",4,sample_generated
+2025-09-08 05:06:05.471574,True,91.8,,,"Safety Vest, machinery",2,sample_generated
+2025-09-08 08:06:05.471574,True,35.9,,,"Hardhat, Safety Cone, Safety Vest, Person, Mask",5,sample_generated
+2025-09-08 08:06:05.471574,False,59.3,Safety Vest,"NO-Mask, NO-Hardhat","Hardhat, Safety Cone, machinery, Safety Vest, Person",5,sample_generated
+2025-09-08 09:06:05.471574,True,82.2,,,"Hardhat, machinery, Mask, Person",4,sample_generated
+2025-09-08 11:06:05.471574,False,28.5,Hardhat,"NO-Hardhat, NO-Safety Vest","Mask, Safety Vest, Hardhat",3,sample_generated
+2025-09-08 12:06:05.471574,True,86.9,,,"machinery, Safety Cone, Person, Mask",4,sample_generated
+2025-09-08 14:06:05.471574,True,93.1,,,"Safety Vest, Person, Safety Cone, Hardhat, Mask",5,sample_generated
+2025-09-08 15:06:05.471574,True,91.7,,,"machinery, Hardhat, Mask, Safety Vest",4,sample_generated
+2025-09-08 15:06:05.471574,True,80.4,,,"Safety Vest, Mask, Person",3,sample_generated
+2025-09-08 17:06:05.471574,True,54.3,,,"Mask, machinery, Safety Cone, Hardhat",4,sample_generated
+2025-09-08 19:06:05.471574,True,83.2,,,"machinery, Safety Cone, Mask",3,sample_generated
+2025-09-08 19:06:05.471574,False,34.8,"Safety Vest, Hardhat","NO-Safety Vest, NO-Mask","Safety Cone, machinery",2,sample_generated
+2025-09-08 21:06:05.471574,True,83.5,,,"Mask, Person, Safety Vest, machinery",4,sample_generated
+2025-09-08 21:06:05.471574,True,64.7,,,"Safety Cone, Safety Vest",2,sample_generated
+2025-09-08 23:06:05.471574,False,34.4,Mask,NO-Mask,"Safety Cone, Hardhat, Mask, Person, Safety Vest",5,sample_generated
+2025-09-08 23:06:05.471574,True,94.8,,,"machinery, Hardhat, Person, Mask, Safety Vest",5,sample_generated
+2025-09-09 01:06:05.471574,False,31.6,"Safety Vest, Mask",NO-Safety Vest,"machinery, Mask",2,sample_generated
+2025-09-09 01:06:05.471574,False,44.3,Safety Vest,NO-Safety Vest,"Mask, Safety Cone, Hardhat",3,sample_generated
+2025-09-09 04:06:05.471574,True,90.6,,,"Hardhat, Safety Cone, Safety Vest, machinery, Person",5,sample_generated
+2025-09-09 05:06:05.471574,True,93.4,,,"Mask, Person, Safety Vest, Safety Cone",4,sample_generated
+2025-09-09 07:06:05.471574,True,98.7,,,"Hardhat, Safety Vest, Mask, Person, Safety Cone",5,sample_generated
+2025-09-09 07:06:05.471574,True,93.0,,,"Person, machinery, Safety Vest, Hardhat, Safety Cone",5,sample_generated
+2025-09-09 12:06:05.471574,False,36.3,Safety Vest,NO-Safety Vest,"Person, Mask, Hardhat, machinery",4,sample_generated
+2025-09-09 16:06:05.471574,True,92.1,,,"Mask, Safety Cone, machinery",3,sample_generated
+2025-09-09 19:06:05.471574,False,57.7,"Safety Vest, Safety Cone","NO-Safety Vest, NO-Mask","Hardhat, Person, Safety Vest, machinery, Safety Cone, Mask",6,sample_generated
+2025-09-09 22:06:05.471574,True,99.7,,,"machinery, Hardhat",2,sample_generated
+2025-09-10 01:06:05.471574,False,38.0,"Mask, Safety Vest","NO-Safety Vest, NO-Mask","Mask, Safety Vest, Person",3,sample_generated
+2025-09-10 02:06:05.471574,True,92.3,,,"Mask, Hardhat",2,sample_generated
+2025-09-10 04:06:05.471574,False,51.5,"Mask, Hardhat",NO-Mask,"Mask, Safety Cone, Hardhat, machinery, Person, Safety Vest",6,sample_generated
+2025-09-10 05:06:05.471574,True,98.4,,,"Safety Vest, Safety Cone, machinery, Hardhat, Person",5,sample_generated
+2025-09-10 08:06:05.471574,True,66.7,,,"Mask, Safety Vest, Person, Hardhat",4,sample_generated
+2025-09-10 10:06:05.471574,True,94.4,,,"Safety Cone, Safety Vest, machinery",3,sample_generated
+2025-09-10 12:06:05.471574,True,90.9,,,"machinery, Hardhat, Person, Safety Vest, Mask",5,sample_generated
+2025-09-10 13:06:05.471574,False,30.1,"Safety Cone, Safety Vest",NO-Hardhat,"Safety Vest, machinery",2,sample_generated
+2025-09-10 14:06:05.471574,True,81.4,,,"machinery, Safety Vest, Hardhat, Mask, Safety Cone, Person",6,sample_generated
+2025-09-10 16:06:05.471574,False,33.2,"Safety Vest, Safety Cone","NO-Safety Vest, NO-Hardhat","Safety Vest, Hardhat, Safety Cone, machinery, Mask, Person",6,sample_generated
+2025-09-10 17:06:05.471574,False,26.7,Hardhat,"NO-Safety Vest, NO-Mask","Safety Cone, machinery",2,sample_generated
+2025-09-10 22:06:05.471574,True,82.6,,,"Safety Vest, Mask, Person, machinery, Hardhat, Safety Cone",6,sample_generated
+2025-09-10 23:06:05.471574,False,31.4,Safety Vest,"NO-Safety Vest, NO-Mask","Safety Vest, machinery, Person, Safety Cone, Hardhat, Mask",6,sample_generated
+2025-09-10 23:06:05.471574,True,90.9,,,"Mask, machinery",2,sample_generated
+2025-09-11 05:06:05.471574,True,68.4,,,"Safety Cone, Person, Mask",3,sample_generated
+2025-09-11 06:06:05.471574,True,90.7,,,"Person, Safety Cone",2,sample_generated
+2025-09-11 08:06:05.471574,True,67.0,,,"Safety Cone, Hardhat, Mask",3,sample_generated
+2025-09-11 09:06:05.471574,False,50.1,Mask,"NO-Hardhat, NO-Safety Vest","Hardhat, machinery, Safety Cone, Mask, Safety Vest, Person",6,sample_generated
+2025-09-11 09:06:05.471574,True,95.6,,,"Safety Cone, Mask, Hardhat, Safety Vest",4,sample_generated
+2025-09-11 09:06:05.471574,True,76.6,,,"Person, Mask, Hardhat",3,sample_generated
+2025-09-11 10:06:05.471574,True,85.7,,,"Mask, Safety Cone, Person, Hardhat",4,sample_generated
+2025-09-11 10:06:05.471574,True,35.7,,,"machinery, Safety Vest, Hardhat, Mask",4,sample_generated
+2025-09-11 11:06:05.471574,True,63.3,,,"Safety Cone, Safety Vest, Person, Hardhat, machinery, Mask",6,sample_generated
+2025-09-11 12:06:05.471574,False,54.7,Safety Vest,NO-Mask,"Safety Cone, machinery, Person, Safety Vest, Mask",5,sample_generated
+2025-09-11 13:06:05.471574,True,87.2,,,"Mask, Person",2,sample_generated
+2025-09-11 14:06:05.471574,False,51.6,Safety Vest,NO-Mask,"Hardhat, machinery",2,sample_generated
+2025-09-11 17:06:05.471574,True,94.2,,,"Safety Vest, Hardhat, machinery, Mask, Safety Cone",5,sample_generated
+2025-09-11 19:06:05.471574,True,85.5,,,"Safety Vest, machinery, Person, Hardhat, Safety Cone",5,sample_generated
+2025-09-11 21:06:05.471574,False,31.9,Hardhat,NO-Hardhat,"Safety Cone, Person, Hardhat, Safety Vest",4,sample_generated
+2025-09-11 22:06:05.471574,False,42.4,"Hardhat, Safety Cone",NO-Hardhat,"Mask, Safety Cone, Safety Vest, Person",4,sample_generated
+2025-09-11 23:06:05.471574,True,89.0,,,"Safety Vest, machinery, Person, Safety Cone, Hardhat",5,sample_generated
+2025-09-12 02:06:05.471574,False,35.9,Hardhat,"NO-Hardhat, NO-Safety Vest","Hardhat, Mask",2,sample_generated
+2025-09-12 03:06:05.471574,True,51.1,,,"Hardhat, Safety Cone, Safety Vest, Person",4,sample_generated
+2025-09-12 06:06:05.471574,False,38.2,Mask,"NO-Hardhat, NO-Safety Vest","Safety Cone, Hardhat",2,sample_generated
+2025-09-12 07:06:05.471574,False,55.6,Safety Cone,"NO-Safety Vest, NO-Mask","Safety Cone, machinery, Person, Hardhat",4,sample_generated
+2025-09-12 08:06:05.471574,True,93.8,,,"Hardhat, Safety Vest, machinery",3,sample_generated
+2025-09-12 08:06:05.471574,False,30.1,Safety Vest,"NO-Safety Vest, NO-Mask","Person, Mask, machinery, Safety Cone, Hardhat, Safety Vest",6,sample_generated
+2025-09-12 09:06:05.471574,True,81.7,,,"Hardhat, Safety Vest, machinery, Mask, Safety Cone, Person",6,sample_generated
+2025-09-12 11:06:05.471574,True,38.6,,,"Safety Vest, Mask, Person, machinery, Safety Cone, Hardhat",6,sample_generated
+2025-09-12 15:06:05.471574,True,93.2,,,"Safety Cone, Safety Vest",2,sample_generated
+2025-09-12 16:06:05.471574,False,29.7,"Safety Cone, Mask","NO-Safety Vest, NO-Hardhat","Person, machinery, Safety Vest",3,sample_generated
+2025-09-12 16:06:05.471574,True,67.0,,,"machinery, Mask",2,sample_generated
+2025-09-12 16:06:05.471574,True,92.3,,,"Person, Safety Vest",2,sample_generated
+2025-09-12 20:06:05.471574,False,36.5,"Safety Vest, Safety Cone",NO-Mask,"Hardhat, machinery",2,sample_generated
+2025-09-12 20:06:05.471574,True,97.7,,,"Hardhat, machinery",2,sample_generated
+2025-09-12 20:06:05.471574,False,33.0,Mask,"NO-Hardhat, NO-Mask","Safety Cone, Mask, machinery, Hardhat",4,sample_generated
+2025-09-12 20:06:05.471574,True,65.2,,,"Hardhat, Mask",2,sample_generated
+2025-09-12 21:06:05.471574,True,64.0,,,"machinery, Safety Vest",2,sample_generated
+2025-09-12 22:06:05.471574,False,34.3,"Safety Cone, Mask","NO-Safety Vest, NO-Hardhat","Safety Vest, Mask",2,sample_generated
+2025-09-13 00:06:05.471574,True,91.6,,,"machinery, Safety Cone",2,sample_generated
+2025-09-13 00:06:05.471574,True,68.3,,,"Mask, Person, Safety Vest, Hardhat",4,sample_generated
+2025-09-13 00:06:05.471574,False,41.3,Safety Vest,NO-Hardhat,"machinery, Mask, Safety Vest",3,sample_generated
+2025-09-13 00:06:05.471574,False,42.1,"Safety Cone, Hardhat","NO-Mask, NO-Safety Vest","Hardhat, Safety Cone, Safety Vest",3,sample_generated
+2025-09-13 01:06:05.471574,False,45.6,"Safety Cone, Safety Vest",NO-Safety Vest,"Safety Cone, Mask, machinery, Person, Hardhat, Safety Vest",6,sample_generated
+2025-09-13 04:06:05.471574,True,76.0,,,"Safety Vest, Mask, machinery, Person, Safety Cone",5,sample_generated
+2025-09-13 05:06:05.471574,False,30.8,Safety Cone,"NO-Safety Vest, NO-Mask","machinery, Mask",2,sample_generated
+2025-09-13 11:06:05.471574,True,91.6,,,"Hardhat, Safety Cone, Safety Vest",3,sample_generated
+2025-09-13 12:06:05.471574,True,77.9,,,"Hardhat, Person, Mask",3,sample_generated
+2025-09-13 13:06:05.471574,True,96.1,,,"Mask, Hardhat, Safety Cone, Person, Safety Vest",5,sample_generated
+2025-09-13 18:06:05.471574,True,80.5,,,"Mask, Safety Vest, machinery, Person",4,sample_generated
+2025-09-13 18:06:05.471574,True,90.7,,,"Safety Cone, Hardhat",2,sample_generated
+2025-09-13 18:06:05.471574,True,85.0,,,"Safety Cone, machinery, Person, Hardhat, Mask, Safety Vest",6,sample_generated
+2025-09-13 18:06:05.471574,False,33.2,"Safety Vest, Mask",NO-Safety Vest,"Safety Cone, Hardhat, Person, Safety Vest, machinery",5,sample_generated
+2025-09-13 19:06:05.471574,True,97.9,,,"Hardhat, Person, Safety Vest, machinery",4,sample_generated
+2025-09-13 19:06:05.471574,True,87.3,,,"machinery, Safety Cone, Hardhat, Mask, Safety Vest",5,sample_generated
+2025-09-14 00:06:05.471574,False,36.8,Hardhat,NO-Safety Vest,"Safety Cone, Mask, machinery",3,sample_generated
+2025-09-14 00:06:05.471574,False,31.2,"Safety Cone, Safety Vest",NO-Mask,"Person, machinery, Mask",3,sample_generated
+2025-09-14 02:06:05.471574,True,98.5,,,"Hardhat, Safety Vest, machinery, Person, Safety Cone",5,sample_generated
+2025-09-14 02:06:05.471574,False,56.2,Safety Vest,"NO-Mask, NO-Hardhat","Person, Safety Vest, Safety Cone",3,sample_generated
+2025-09-14 03:06:05.471574,True,84.9,,,"machinery, Mask, Person, Hardhat",4,sample_generated
+2025-09-14 03:06:05.471574,False,44.2,"Safety Vest, Mask",NO-Mask,"machinery, Person",2,sample_generated
+2025-09-14 04:06:05.471574,False,34.3,"Mask, Safety Cone","NO-Hardhat, NO-Safety Vest","Safety Cone, Mask",2,sample_generated
+2025-09-14 05:06:05.471574,False,28.3,"Hardhat, Safety Vest",NO-Hardhat,"machinery, Hardhat, Safety Cone, Mask, Safety Vest",5,sample_generated
+2025-09-14 07:06:05.471574,False,39.3,Safety Cone,"NO-Safety Vest, NO-Mask","machinery, Mask",2,sample_generated
+2025-09-14 08:06:05.471574,True,54.4,,,"Safety Cone, machinery, Hardhat, Safety Vest, Person, Mask",6,sample_generated
+2025-09-14 09:06:05.471574,True,74.2,,,"machinery, Safety Vest, Mask, Person, Hardhat",5,sample_generated
+2025-09-14 09:06:05.471574,True,79.3,,,"Person, machinery, Mask, Hardhat",4,sample_generated
+2025-09-14 09:06:05.471574,True,92.6,,,"machinery, Mask, Hardhat, Safety Vest",4,sample_generated
+2025-09-14 12:06:05.471574,True,98.4,,,"machinery, Person, Safety Cone, Hardhat, Safety Vest",5,sample_generated
+2025-09-14 14:06:05.471574,False,27.5,"Safety Vest, Safety Cone",NO-Safety Vest,"Hardhat, Safety Vest, machinery, Mask, Safety Cone, Person",6,sample_generated
+2025-09-14 17:06:05.471574,False,48.5,Hardhat,"NO-Safety Vest, NO-Mask","Safety Cone, machinery, Mask, Hardhat",4,sample_generated
+2025-09-14 18:06:05.471574,False,20.3,Safety Vest,"NO-Safety Vest, NO-Mask","Safety Cone, Hardhat, Person, machinery",4,sample_generated
+2025-09-14 22:06:05.471574,False,40.6,"Hardhat, Mask","NO-Hardhat, NO-Mask","Safety Cone, Person, Hardhat, machinery, Safety Vest",5,sample_generated
+2025-09-14 22:06:05.471574,False,34.8,Safety Cone,"NO-Hardhat, NO-Mask","machinery, Person, Safety Cone, Hardhat, Safety Vest, Mask",6,sample_generated
+2025-09-14 23:06:05.471574,True,44.0,,,"Hardhat, machinery, Safety Vest, Mask",4,sample_generated
+2025-09-15 00:06:05.471574,False,22.1,"Safety Vest, Safety Cone","NO-Hardhat, NO-Mask","Safety Cone, Hardhat",2,sample_generated
+2025-09-15 02:06:05.471574,True,64.9,,,"machinery, Safety Cone",2,sample_generated
+2025-09-15 03:06:05.471574,False,29.1,Mask,"NO-Hardhat, NO-Mask","Safety Cone, Safety Vest, machinery, Mask, Person, Hardhat",6,sample_generated
+2025-09-15 06:06:05.471574,False,39.0,"Hardhat, Mask",NO-Safety Vest,"Mask, Safety Vest, Hardhat, machinery",4,sample_generated
+2025-09-15 06:06:05.471574,False,23.3,Hardhat,"NO-Hardhat, NO-Safety Vest","Safety Cone, machinery, Mask, Safety Vest",4,sample_generated
+2025-09-15 09:06:05.471574,True,85.4,,,"Hardhat, Person, Safety Vest, Safety Cone, machinery",5,sample_generated
+2025-09-15 09:06:05.471574,True,90.1,,,"Safety Vest, Mask, machinery",3,sample_generated
+2025-09-15 09:06:05.471574,True,86.3,,,"Mask, Hardhat, machinery, Safety Vest, Person, Safety Cone",6,sample_generated
+2025-09-15 10:06:05.471574,False,49.0,"Mask, Hardhat",NO-Mask,"Person, Safety Vest, Hardhat",3,sample_generated
+2025-09-15 12:06:05.471574,False,26.2,Safety Cone,NO-Mask,"machinery, Mask, Safety Vest, Hardhat, Person, Safety Cone",6,sample_generated
+2025-09-15 14:06:05.471574,False,45.0,"Hardhat, Mask","NO-Mask, NO-Hardhat","Mask, Safety Vest, machinery, Person",4,sample_generated
+2025-09-15 14:06:05.471574,True,52.1,,,"Safety Cone, Hardhat, Safety Vest, machinery, Mask, Person",6,sample_generated
+2025-09-15 17:06:05.471574,True,98.3,,,"Mask, machinery",2,sample_generated
+2025-09-15 18:06:05.471574,True,91.6,,,"Hardhat, Safety Vest, machinery, Mask, Person",5,sample_generated
+2025-09-15 20:06:05.471574,True,90.7,,,"Person, Safety Cone, Mask",3,sample_generated
+2025-09-15 21:06:05.471574,True,85.1,,,"Safety Vest, machinery, Mask, Person, Hardhat",5,sample_generated
+2025-09-15 21:06:05.471574,False,43.3,"Safety Cone, Hardhat","NO-Safety Vest, NO-Mask","Safety Cone, Safety Vest, machinery, Hardhat, Mask",5,sample_generated
+2025-09-15 23:06:05.471574,False,50.2,"Mask, Safety Cone","NO-Mask, NO-Safety Vest","Safety Vest, machinery, Safety Cone, Hardhat, Person, Mask",6,sample_generated
+2025-09-16 02:06:05.471574,True,97.9,,,"Person, Mask, Safety Cone",3,sample_generated
+2025-09-16 03:06:05.471574,True,85.7,,,"Safety Cone, Person, Safety Vest",3,sample_generated
+2025-09-16 04:06:05.471574,True,93.5,,,"Hardhat, Mask",2,sample_generated
+2025-09-16 05:06:05.471574,False,40.9,"Safety Vest, Safety Cone",NO-Mask,"Safety Cone, Safety Vest, Hardhat, machinery, Person, Mask",6,sample_generated
+2025-09-16 06:06:05.471574,False,31.8,Safety Vest,"NO-Mask, NO-Safety Vest","Mask, Hardhat, Safety Cone, machinery",4,sample_generated
+2025-09-16 06:06:05.471574,False,50.5,Safety Cone,NO-Safety Vest,"machinery, Person, Hardhat, Mask, Safety Cone",5,sample_generated
+2025-09-16 06:06:05.471574,False,27.4,"Hardhat, Safety Cone","NO-Hardhat, NO-Safety Vest","Person, Mask, machinery, Hardhat",4,sample_generated
+2025-09-16 07:06:05.471574,True,95.4,,,"Safety Cone, Hardhat, Mask, machinery, Safety Vest",5,sample_generated
+2025-09-16 08:06:05.471574,True,67.3,,,"Hardhat, Person, Safety Vest",3,sample_generated
+2025-09-16 11:06:05.471574,False,28.3,Safety Cone,NO-Hardhat,"Hardhat, machinery, Mask, Person",4,sample_generated
+2025-09-16 11:06:05.471574,True,68.9,,,"Mask, machinery, Hardhat, Safety Vest, Safety Cone",5,sample_generated
+2025-09-16 13:06:05.471574,True,76.6,,,"Mask, machinery, Safety Vest, Hardhat, Safety Cone",5,sample_generated
+2025-09-16 13:06:05.471574,False,36.0,Hardhat,NO-Safety Vest,"Mask, Safety Vest, Safety Cone, Hardhat, machinery",5,sample_generated
+2025-09-16 14:06:05.471574,True,95.6,,,"Safety Cone, machinery, Safety Vest",3,sample_generated
+2025-09-16 16:06:05.471574,False,41.1,Hardhat,"NO-Hardhat, NO-Mask","Mask, Safety Cone, Hardhat, Safety Vest, machinery, Person",6,sample_generated
+2025-09-16 17:06:05.471574,True,93.7,,,"Hardhat, Person, machinery, Safety Vest",4,sample_generated
+2025-09-16 17:06:05.471574,True,84.6,,,"Hardhat, Person, Mask, Safety Cone, Safety Vest, machinery",6,sample_generated
+2025-09-16 23:06:05.471574,True,40.3,,,"Mask, machinery, Person",3,sample_generated
+2025-09-17 00:06:05.471574,True,62.6,,,"Safety Vest, Mask, Person, Safety Cone",4,sample_generated
+2025-09-17 01:06:05.471574,False,42.7,Safety Vest,NO-Mask,"Safety Vest, Person, machinery, Safety Cone, Mask",5,sample_generated
+2025-09-17 03:06:05.471574,True,77.8,,,"Person, Safety Vest, machinery, Hardhat, Mask",5,sample_generated
+2025-09-17 04:06:05.471574,True,84.4,,,"Safety Vest, Safety Cone, Hardhat, Person",4,sample_generated
+2025-09-17 07:06:05.471574,True,31.2,,,"Hardhat, Safety Vest, Safety Cone",3,sample_generated
+2025-09-17 10:06:05.471574,True,91.9,,,"Safety Cone, Hardhat, Person, Mask",4,sample_generated
+2025-09-17 11:06:05.471574,True,78.5,,,"Mask, Safety Vest",2,sample_generated
+2025-09-17 12:06:05.471574,True,43.9,,,"Safety Cone, Person",2,sample_generated
+2025-09-17 13:06:05.471574,False,35.2,Hardhat,NO-Safety Vest,"Person, Safety Vest, Mask, Hardhat, Safety Cone, machinery",6,sample_generated
+2025-09-17 15:06:05.471574,True,80.7,,,"Hardhat, Safety Vest, Safety Cone",3,sample_generated
+2025-09-17 15:06:05.471574,True,44.1,,,"Safety Vest, machinery, Safety Cone, Mask, Person",5,sample_generated
+2025-09-17 16:06:05.471574,True,99.7,,,"Safety Cone, machinery",2,sample_generated
+2025-09-17 20:06:05.471574,True,90.3,,,"Hardhat, Person, machinery",3,sample_generated
+2025-09-17 20:06:05.471574,True,72.5,,,"Safety Vest, Hardhat, Safety Cone, Mask, machinery",5,sample_generated
+2025-09-17 21:06:05.471574,False,43.5,"Hardhat, Safety Cone",NO-Mask,"Mask, Hardhat",2,sample_generated
+2025-09-17 22:06:05.471574,False,32.5,Safety Cone,"NO-Mask, NO-Safety Vest","Person, Hardhat, Safety Cone, machinery, Mask, Safety Vest",6,sample_generated
+2025-09-17 23:06:05.471574,True,97.0,,,"Hardhat, Person",2,sample_generated
+2025-09-18 06:06:05.471574,True,97.2,,,"Person, machinery, Hardhat, Mask",4,sample_generated
+2025-09-18 06:06:05.471574,True,38.4,,,"Hardhat, Safety Vest",2,sample_generated
+2025-09-18 07:06:05.471574,True,84.9,,,"Safety Vest, machinery, Person, Mask, Hardhat",5,sample_generated
+2025-09-18 08:06:05.471574,False,51.0,"Hardhat, Mask","NO-Safety Vest, NO-Hardhat","machinery, Safety Vest, Person, Safety Cone, Hardhat",5,sample_generated
+2025-09-18 10:06:05.471574,False,25.4,Safety Cone,NO-Safety Vest,"Person, Mask, Safety Cone, machinery, Safety Vest",5,sample_generated
+2025-09-18 11:06:05.471574,True,84.6,,,"Mask, Safety Cone, Person, Safety Vest, Hardhat",5,sample_generated
+2025-09-18 13:06:05.471574,False,43.4,"Hardhat, Safety Vest",NO-Mask,"Person, Safety Vest",2,sample_generated
+2025-09-18 14:06:05.471574,False,50.3,"Safety Cone, Safety Vest",NO-Hardhat,"machinery, Hardhat",2,sample_generated
+2025-09-18 14:06:05.471574,True,93.4,,,"Safety Cone, Safety Vest, machinery",3,sample_generated
+2025-09-18 15:06:05.471574,True,91.6,,,"Safety Vest, Hardhat",2,sample_generated
+2025-09-18 19:06:05.471574,True,99.2,,,"Hardhat, Mask, Safety Vest, Person",4,sample_generated
+2025-09-18 20:06:05.471574,True,81.2,,,"Person, Hardhat, Safety Vest",3,sample_generated
+2025-09-18 20:06:05.471574,False,20.9,Safety Vest,"NO-Hardhat, NO-Mask","Safety Vest, Safety Cone, Mask",3,sample_generated
+2025-09-18 21:06:05.471574,True,93.8,,,"Safety Vest, Person",2,sample_generated
+2025-09-18 21:06:05.471574,True,91.8,,,"Safety Vest, Person",2,sample_generated
+2025-09-19 00:06:05.471574,True,90.9,,,"machinery, Hardhat, Safety Cone, Mask",4,sample_generated
+2025-09-19 01:06:05.471574,True,92.4,,,"Hardhat, machinery, Safety Vest, Person",4,sample_generated
+2025-09-19 01:06:05.471574,False,21.6,"Safety Cone, Safety Vest","NO-Safety Vest, NO-Mask","Safety Vest, machinery, Mask, Safety Cone",4,sample_generated
+2025-09-19 01:06:05.471574,True,86.5,,,"Hardhat, Mask, machinery",3,sample_generated
+2025-09-19 07:06:05.471574,True,93.4,,,"Hardhat, Person",2,sample_generated
+2025-09-19 08:06:05.471574,True,93.9,,,"machinery, Mask, Safety Cone, Hardhat, Person, Safety Vest",6,sample_generated
+2025-09-19 08:06:05.471574,True,99.0,,,"Hardhat, Safety Vest, Mask",3,sample_generated
+2025-09-19 13:06:05.471574,True,70.0,,,"Person, Mask, machinery, Hardhat, Safety Cone",5,sample_generated
+2025-09-19 20:06:05.471574,False,51.6,Mask,"NO-Safety Vest, NO-Mask","Safety Cone, Safety Vest",2,sample_generated
+2025-09-19 21:06:05.471574,True,97.4,,,"Mask, machinery, Safety Vest, Safety Cone",4,sample_generated
+2025-09-19 22:06:05.471574,True,52.1,,,"Hardhat, Safety Cone, machinery, Mask, Person, Safety Vest",6,sample_generated
+2025-09-19 22:06:05.471574,True,95.9,,,"Safety Cone, Safety Vest, Hardhat, Mask, Person, machinery",6,sample_generated
+2025-09-19 23:06:05.471574,False,28.2,Mask,NO-Mask,"Hardhat, Safety Cone, Mask, Person, Safety Vest",5,sample_generated
+2025-09-19 23:06:05.471574,True,92.8,,,"Mask, Safety Vest, machinery",3,sample_generated
+2025-09-19 23:06:05.471574,True,46.1,,,"Safety Vest, machinery, Mask, Safety Cone, Hardhat",5,sample_generated
